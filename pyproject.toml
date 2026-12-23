@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "macos-stdio-mcp"
+version = "0.2.0"
+description = "Zero-dependency Python stdio Model Context Protocol (MCP) server for macOS Spotlight search, arbitrary-precision AST math, and read-only system diagnostics"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Félix Mora-Camino" }]
+keywords = ["mcp", "model-context-protocol", "macos", "spotlight", "claude", "json-rpc"]
+dependencies = []
+
+[project.scripts]
+macos-stdio-mcp = "macos_stdio_mcp:main"
